@@ -1,2 +1,13 @@
-# Extends the whyspace vault root document and attachment allowlist when opened from that vault.
-# No additional project-specific exclusions identified.
+# Project-local Obsidian scan exclusions.
+.git/
+.codex-artifact-work/
+.DS_Store
+Thumbs.db
+
+# Python environments and generated caches.
+/.venv/
+/venv/
+__pycache__/
+/.pytest_cache/
+/.mypy_cache/
+/.ruff_cache/
